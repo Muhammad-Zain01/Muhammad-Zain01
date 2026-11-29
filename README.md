@@ -1,85 +1,126 @@
-<div align="center">
+<a href="https://muhammad-zain.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/hero-mobile.webp">
+    <img src="./assets/hero.webp" width="100%" alt="Muhammad Zain. Helping businesses solve costly problems and scale with AI. AI automation, AI agents and custom AI solutions.">
+  </picture>
+</a>
 
-# Muhammad Zain
+<br>
+<br>
 
-### Full-Stack Engineer · Product Builder
+Manual work, slow customer replies and data stuck in documents cost you every day. **I find where AI helps and build it into the tools you already use.**
 
-I’m a full-stack software engineer with 5+ years of experience building web applications and SaaS products from idea to production.
-
-<p>
-  <a href="https://muhammad-zain.com"><img src="https://img.shields.io/badge/Portfolio-website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/muhammad-zain01"><img src="https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:hi@muhammad-zain.com"><img src="https://img.shields.io/badge/Email-say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-</div>
-
-## About
-
-For the last 5+ years, I’ve been building web apps that people use: customer-facing interfaces, internal tools, dashboards, collaboration products, and the systems behind them. On my own products, I’ve been the solo engineer from the first idea to production, understanding the problem, shaping the solution, writing the frontend and backend, deploying it, and improving it after launch.
-
-My strongest foundation is product engineering: React and Next.js on the frontend, Node.js and Python on the backend, and the database, infrastructure, testing, and deployment work that makes an application dependable.
-
-AI is part of my recent work, but it is not the whole story. I use it when it makes a product more useful, such as automating repetitive work, searching business data, or turning natural language into a practical workflow.
-
-## What I work on
-
-- **Web applications and SaaS products:** multi-tenant systems, permissions, billing, dashboards, and real-time collaboration
-- **Frontend engineering:** responsive interfaces, reusable design systems, accessibility, and performance
-- **Backend engineering:** APIs, data models, authentication, integrations, background jobs, and production systems
-- **Product ownership:** taking a product from the first idea through development, deployment, and iteration
-- **AI features:** agents, retrieval, structured extraction, and workflow automation
-
-## Products I’ve Built
-
-- **[Protawk](https://www.protawk.com)**, Solo Engineer, Product & Engineering  
-  A project management and team workspace for freelancers, agencies, and small teams.
-- **[Tweetpilot](https://muhammad-zain.com/work/tweetpilot/)**, Solo Engineer, Product & Engineering  
-  An AI copilot that helps founders find the right conversations and write replies in their own voice.
-- **[Trackwise](https://muhammad-zain.com/work/track-wise/)**, Solo Engineer, Product & Engineering  
-  A finance assistant that turns natural-language messages into expense tracking and budgeting actions.
-- **[FasterHQ](https://fasterhq.com)**, Software Engineer  
-  A business platform bringing websites, customers, marketing, and everyday operations into one workspace.
-
-## Open source
-
-### [AgentDock](https://github.com/agentdock-ai/agentdock)
-
-I also work on AgentDock, reusable TypeScript infrastructure for building agent-powered applications. The project focuses on the engineering underneath agents: agent loops, tool registries, memory, compression, provider helpers, contracts, checkpoints, and reliable execution across application boundaries.
-
-It is a monorepo of independently publishable packages, designed to give developers a clearer foundation for building, testing, and running agent workflows in real products.
-
-## Toolbox
+I'm an AI automation engineer, the founder of [Protawk](https://www.protawk.com), and I have 5+ years of experience building software businesses depend on. **I'm available for client projects.**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,fastapi,postgres,prisma,redis,docker,aws,tailwind" alt="TypeScript, JavaScript, React, Next.js, Node.js, Python, FastAPI, PostgreSQL, Prisma, Redis, Docker, AWS, and Tailwind CSS" />
+  <a href="https://muhammad-zain.com/start/"><img src="./assets/btn-call.webp" height="46" alt="Book a free call"></a>&nbsp;&nbsp;<a href="https://muhammad-zain.com/work/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-work-dark.webp"><img src="./assets/btn-work-light.webp" height="46" alt="See my work"></picture></a>
 </p>
 
-**AI:** OpenAI, LangChain, RAG, agent workflows, evaluation, cost tracking  
-**Product & engineering:** SaaS architecture, REST APIs, real-time systems, authentication, billing, testing, CI/CD
+<sub>30 minutes · Free · No obligation</sub>
 
-## How I work
+<br>
 
-I like owning problems end to end. I start by understanding what needs to exist, make the trade-offs explicit, and build in small, testable pieces. I care about the details users feel, including speed, clarity, and reliability, as well as the details developers inherit six months later.
+## What I build
 
-## A few things I believe
+AI that takes work off your team's plate.
 
-- Good software starts with a clear problem.
-- A strong frontend still needs a strong system behind it.
-- Product decisions and engineering decisions are connected.
-- Shipping is part of the engineering job.
+| Service | What you get |
+| :--- | :--- |
+| **AI agents** | Routine tasks handled across your tools, with a person checking where it matters.<br><sub>Follow-ups · Scheduling · Data entry</sub> |
+| **AI voice agents** | Calls answered, appointments booked and tricky calls passed to your team.<br><sub>Phone support · Booking · Staff handoff</sub> |
+| **AI assistants** | Instant answers from your own documents, with the source shown.<br><sub>Customer support · Team help desk</sub> |
+| **Document automation** | Documents read and entered for you, with no typing by hand.<br><sub>Invoices · Contracts · Forms</sub> |
+| **Safe, reliable AI** | Testing and safety checks so your AI gets answers right and stays on script.<br><sub>Accuracy testing · Safety rules · Monitoring</sub> |
 
-## Let’s build something useful
+Already have a product? I can add AI to it, connected to your own data and placed where people already work.
 
-Have a product idea, a web app, an AI workflow, or a codebase that needs untangling?
+<br>
+
+## Selected work
+
+<a href="https://muhammad-zain.com/work/protawk/"><img src="./assets/work-protawk.webp" width="100%" alt="Protawk's AI assistant showing project completion and overdue tasks"></a>
+
+### Protawk
+
+**The AI-native workspace for your team and your agents.** Tasks, chat, files and time tracking, with an assistant that follows your team's permissions.
+
+[**Case study**](https://muhammad-zain.com/work/protawk/) &nbsp;·&nbsp; [Live product](https://www.protawk.com)<br>
+<sub>Founder, product and engineering</sub>
+
+<br>
+
+<a href="https://muhammad-zain.com/work/agentdock/"><img src="./assets/work-agentdock.webp" width="100%" alt="An Agentdock agent answering with a live revenue chart"></a>
+
+### Agentdock
+
+**From agent to application.** Puts a LangGraph agent inside a real product, with one typed event stream, approvals, saved conversations and editable React chat components.
+
+[**Case study**](https://muhammad-zain.com/work/agentdock/) &nbsp;·&nbsp; [Source](https://github.com/agentdock-ai/agentdock) &nbsp;·&nbsp; [Website](https://agentdock-ai.vercel.app/)<br>
+<sub>Creator and maintainer · Open source, MIT</sub>
+
+<br>
+
+<a href="https://muhammad-zain.com/work/fluentify/"><img src="./assets/work-fluentify.webp" width="100%" alt="Fluentify's AI tutor correcting a sentence during a conversation"></a>
+
+### Fluentify
+
+**A self-hosted AI tutor for spoken English.** It corrects you as you talk, remembers what to practise and turns your mistakes into lessons.
+
+[**Case study**](https://muhammad-zain.com/work/fluentify/) &nbsp;·&nbsp; [Source](https://github.com/Muhammad-Zain01/Fluentify)<br>
+<sub>Creator · Open source, MIT</sub>
+
+<br>
+
+## How we work together
+
+| | Step |
+| :--- | :--- |
+| `01` | **First call.** We work out what actually has to exist.<br><sub>You get: Scope and quote</sub> |
+| `02` | **Written plan.** You can read and question it before any code is written.<br><sub>You get: A plan you sign off</sub> |
+| `03` | **Weekly builds.** Working software on a staging URL, so you judge progress yourself.<br><sub>You get: A new build every week</sub> |
+| `04` | **Launch.** I ship to production and stay close while the first real users arrive.<br><sub>You get: Live in production</sub> |
+| `05` | **Review and improve.** We look at how it performs, and the next builds start from that.<br><sub>You get: Usage review</sub> |
+
+I can own a project end to end or work alongside your team.
+
+<br>
+
+## In their words
+
+> "His ability to combine technical expertise with product thinking is rare."
+>
+> **Tanzeel Rehman**, Founder of Bitflow
+
+> "He doesn't just wait for instructions, he thinks ahead and gets things done."
+>
+> **Huzaifa Zahoor**, Founder of Meyka AI
+
+<br>
+
+## Experience and stack
+
+**Products I've built and worked on:** Protawk (Founder) · FasterHQ (Founding Engineer) · WebHR (Full-stack Engineer) · Bitflow (Product and Engineering) · Meyka AI (Software Engineer)
+
+**AI:** OpenAI, LangChain, LangGraph, RAG, agent workflows, evaluation, cost tracking<br>
+**Frontend:** TypeScript, React, Next.js, Tailwind CSS<br>
+**Backend:** Node.js, Python, FastAPI, PostgreSQL, Prisma, Redis<br>
+**Infrastructure:** Docker, AWS
+
+<br>
+
+---
 
 <div align="center">
 
-### [Tell me what you’re building →](mailto:hi@muhammad-zain.com)
+### What's taking up your team's time or costing you money?
 
-<a href="https://github.com/Muhammad-Zain01">GitHub</a> ·
-<a href="https://www.linkedin.com/in/muhammad-zain01">LinkedIn</a> ·
-<a href="https://x.com/mhdzainm">X</a> ·
-<a href="https://muhammad-zain.com">Website</a>
+Tell me about it. I'll reply within one working day to set up a free 30-minute call.<br>
+You'll get an honest view on whether it's worth building, plus a rough plan, timeline and cost.
+
+<a href="https://muhammad-zain.com/start/"><img src="./assets/btn-call.webp" height="46" alt="Book a free call"></a>
+
+<br>
+
+[Website](https://muhammad-zain.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/muhammad-zain01) &nbsp;·&nbsp; [X](https://x.com/mhdzainm) &nbsp;·&nbsp; [YouTube](https://www.youtube.com/@mhdzainn) &nbsp;·&nbsp; [Email](mailto:hi@muhammad-zain.com)
 
 </div>
