@@ -38,62 +38,48 @@ Already have a product? I can add AI to it, connected to your own data and place
 
 ## Selected work
 
-<a href="https://muhammad-zain.com/work/protawk/"><img src="./assets/work-protawk.webp" width="100%" alt="Protawk's AI assistant showing project completion and overdue tasks"></a>
+<p align="center">
+  <a href="https://muhammad-zain.com/work/protawk/"><img src="./assets/work-protawk.gif" width="410" alt="Protawk demo: the AI assistant answers a project question, asks before making changes, then shows the task board and team chat"></a>&nbsp;&nbsp;
+  <a href="https://muhammad-zain.com/work/agentdock/"><img src="./assets/work-agentdock.gif" width="410" alt="Agentdock demo: an agent answers with a live revenue chart and asks for approval before sending an email"></a>
+</p>
+<p align="center">
+  <a href="https://muhammad-zain.com/work/fluentify/"><img src="./assets/work-fluentify.gif" width="410" alt="Fluentify demo: an AI tutor corrects a sentence, then shows guided lessons and a weekly report"></a>&nbsp;&nbsp;
+  <a href="https://muhammad-zain.com/start/"><img src="./assets/work-next.webp" width="410" alt="Your project could be next. Book a free 30-minute call."></a>
+</p>
 
-### Protawk
-
-**The AI-native workspace for your team and your agents.** Tasks, chat, files and time tracking, with an assistant that follows your team's permissions.
-
-[**Case study**](https://muhammad-zain.com/work/protawk/) &nbsp;·&nbsp; [Live product](https://www.protawk.com)<br>
-<sub>Founder, product and engineering</sub>
-
-<br>
-
-<a href="https://muhammad-zain.com/work/agentdock/"><img src="./assets/work-agentdock.webp" width="100%" alt="An Agentdock agent answering with a live revenue chart"></a>
-
-### Agentdock
-
-**From agent to application.** Puts a LangGraph agent inside a real product, with one typed event stream, approvals, saved conversations and editable React chat components.
-
-[**Case study**](https://muhammad-zain.com/work/agentdock/) &nbsp;·&nbsp; [Source](https://github.com/agentdock-ai/agentdock) &nbsp;·&nbsp; [Website](https://agentdock-ai.vercel.app/)<br>
-<sub>Creator and maintainer · Open source, MIT</sub>
-
-<br>
-
-<a href="https://muhammad-zain.com/work/fluentify/"><img src="./assets/work-fluentify.webp" width="100%" alt="Fluentify's AI tutor correcting a sentence during a conversation"></a>
-
-### Fluentify
-
-**A self-hosted AI tutor for spoken English.** It corrects you as you talk, remembers what to practise and turns your mistakes into lessons.
-
-[**Case study**](https://muhammad-zain.com/work/fluentify/) &nbsp;·&nbsp; [Source](https://github.com/Muhammad-Zain01/Fluentify)<br>
-<sub>Creator · Open source, MIT</sub>
+- **[Protawk](https://muhammad-zain.com/work/protawk/):** the AI-native workspace for your team and your agents. Founder. [Live product](https://www.protawk.com)
+- **[Agentdock](https://muhammad-zain.com/work/agentdock/):** from agent to application, with a LangGraph agent inside a real product. Creator, open source (MIT). [Source](https://github.com/agentdock-ai/agentdock) · [Website](https://agentdock-ai.vercel.app/)
+- **[Fluentify](https://muhammad-zain.com/work/fluentify/):** a self-hosted AI tutor for spoken English. Creator, open source (MIT). [Source](https://github.com/Muhammad-Zain01/Fluentify)
 
 <br>
 
 ## How we work together
 
-| | Step |
-| :--- | :--- |
-| `01` | **First call.** We work out what actually has to exist.<br><sub>You get: Scope and quote</sub> |
-| `02` | **Written plan.** You can read and question it before any code is written.<br><sub>You get: A plan you sign off</sub> |
-| `03` | **Weekly builds.** Working software on a staging URL, so you judge progress yourself.<br><sub>You get: A new build every week</sub> |
-| `04` | **Launch.** I ship to production and stay close while the first real users arrive.<br><sub>You get: Live in production</sub> |
-| `05` | **Review and improve.** We look at how it performs, and the next builds start from that.<br><sub>You get: Usage review</sub> |
-
-I can own a project end to end or work alongside your team.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/step-1-dark.webp"><img src="./assets/step-1-light.webp" width="410" alt="Step 1, First call. We work out what actually has to exist. You get: Scope and quote."></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/step-2-dark.webp"><img src="./assets/step-2-light.webp" width="410" alt="Step 2, Written plan. You can read and question it before any code is written. You get: A plan you sign off."></picture>
+</p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/step-3-dark.webp"><img src="./assets/step-3-light.webp" width="410" alt="Step 3, Weekly builds. Working software on a staging URL, so you judge progress yourself. You get: A new build every week."></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/step-4-dark.webp"><img src="./assets/step-4-light.webp" width="410" alt="Step 4, Launch. I ship to production and stay close while the first real users arrive. You get: Live in production."></picture>
+</p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/step-5-dark.webp"><img src="./assets/step-5-light.webp" width="410" alt="Step 5, Review and improve. We look at how it performs, and the next builds start from that. You get: Usage review."></picture>&nbsp;&nbsp;
+  <img src="./assets/step-team.webp" width="410" alt="Solo, or with your team. I can own a project end to end or work alongside your team.">
+</p>
 
 <br>
 
 ## In their words
 
-> "His ability to combine technical expertise with product thinking is rare."
->
-> **Tanzeel Rehman**, Founder of Bitflow
-
-> "He doesn't just wait for instructions, he thinks ahead and gets things done."
->
-> **Huzaifa Zahoor**, Founder of Meyka AI
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/quote-tanzeel-dark.webp"><img src="./assets/quote-tanzeel-light.webp" width="410" alt="His ability to combine technical expertise with product thinking is rare. Tanzeel Rehman, Founder of Bitflow."></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/quote-huzaifa-dark.webp"><img src="./assets/quote-huzaifa-light.webp" width="410" alt="He doesn’t just wait for instructions, he thinks ahead and gets things done. Huzaifa Zahoor, Founder of Meyka AI."></picture>
+</p>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/quote-basit-dark.webp"><img src="./assets/quote-basit-light.webp" width="410" alt="His enthusiasm and willingness to help inspired everyone on the team. Abdul Basit Memon, Senior Software Engineering Manager, WebHR."></picture>&nbsp;&nbsp;
+  <img src="./assets/quote-years.webp" width="410" alt="5+ years building software businesses depend on.">
+</p>
 
 <br>
 
